@@ -1,5 +1,7 @@
 Welcome to the fastc wiki!
 
+`channels.json` - holds the info needed to generate asterisk config and dialplan related to voice channels
+
 ```
 {
         "dongles": {
@@ -13,10 +15,6 @@ Welcome to the fastc wiki!
                         "label": "Displayed instead of number from SIM (if specified)",
                         "sms": "own" | "any" | "disabled",
                         "calls": "own" | "any" | "disabled"
-                },
-                "vodacom1": {
-                        "number": "+255755442299",
-                        "sms": "any"
                 }
         },
         "sip": {},
