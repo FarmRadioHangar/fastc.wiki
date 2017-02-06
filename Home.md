@@ -13,8 +13,8 @@ Welcome to the fastc wiki!
                         "rx-gain": 2,
                         "tx-gain": 4,
                         "label": "Displayed instead of number from SIM (if specified)",
-                        "sms": "own" | "any" | "disabled",
-                        "calls": "own" | "any" | "disabled"
+                        "sms_out": "own" | "any" | "disabled",
+                        "calls_out": "own" | "any" | "disabled"
                 }
         },
         "sip": {},
